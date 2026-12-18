@@ -165,4 +165,4 @@ cargo test --target aarch64-unknown-linux-gnu -p ch06-simd   # needs qemu-user a
 
 ## License
 
-Code and text are dual-licensed under MIT or Apache-2.0, at your option. SmolLM2 weights are not included in this repository and are licensed separately by Hugging Face (Apache 2.0).
+Code and text are dual-licensed under the [MIT license](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE), at your option. Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in this repository, as defined in the Apache-2.0 license, is dual-licensed as above, without any additional terms or conditions. SmolLM2 weights are not included in this repository and are licensed separately by Hugging Face (Apache 2.0).
